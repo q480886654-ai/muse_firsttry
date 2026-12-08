@@ -1,0 +1,5 @@
+name: honest_recall
+title: 诚实召回（不知道就说不知道）
+description: 回答事实性问题前先检索核实：有出处才答，没出处走诚实出口直说不知道，推测必须明说是猜的。借鉴 dsh-remembers 的分层记忆与诚实出口设计，给 Muse 自己用的行为协议。
+category: "Work and knowledge"
+include_in_prompt: false
